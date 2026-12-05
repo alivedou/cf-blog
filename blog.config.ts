@@ -13,7 +13,7 @@ import { Home, Archive, Tag, User, MessageCircle, Tv, Share2,Image, HelpCircle, 
  */
 
 // 1. 网站标题（显示在浏览器标签页上）
-export const SITE_TITLE = "张三的个人博客";
+export const SITE_TITLE = "hzm的个人博客";
 
 // 2. 网站首页描述（显示在首页标题下方，简短介绍）
 export const HOME_PAGE_DESCRIPTION = "分享关于设计、技术与创意过程的思考。";
@@ -25,17 +25,17 @@ export const HOME_PAGE_DESCRIPTION = "分享关于设计、技术与创意过程
  */
 
 // 3. 用户名
-export const AUTHOR_NAME = "张三";
+export const AUTHOR_NAME = "hzm";
 
 // 4. 职业称号/简介
-export const AUTHOR_TITLE = "一个热爱生活的开发者";
+export const AUTHOR_TITLE = "一个开发者";
 
 // 5. 联系邮箱/链接 (显示在头像下方)
-export const AUTHOR_CONTACT = "mailto:webmaster@example.com";
+export const AUTHOR_CONTACT = "hzm_fastlight@163.com";
 
 // 6. 头像图片路径
 // 可以使用远程链接，或者将图片放入 public/images/ 后使用 "/images/文件名.jpg"
-export const AUTHOR_AVATAR = "public/images/kun.jpg";
+export const AUTHOR_AVATAR = "public/images/xmtx.jpg";
 
 
 /**
@@ -85,6 +85,7 @@ export const ABOUT_PAGE_CONFIG = {
 这里是我的个人空间，记录我的学习、思考和生活点滴。
 我热爱技术，也喜欢探索生活中的各种可能性。
 希望这里的内容能给你带来一些启发。
+kskbl,zdjd,wk,zkbl,wmp,wzdsl
   `.trim()
 };
 
@@ -114,7 +115,7 @@ export const SITE_BG_OPACITY = 0.85;
 export const POST_BOTTOM_IMAGES = [
   {
     enabled: true,
-    url: "public/images/kun.jpg",
+    url: "public/images/xmtx.jpg",
     label: "关注我的公众号" 
   },
 ];
